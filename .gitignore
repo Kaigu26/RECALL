@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.xlsx
+*.xls
+*.csv
+*.zip
+*.json
+!package.json
+*.log
+.openai/
+node_modules/

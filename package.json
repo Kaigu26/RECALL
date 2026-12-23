@@ -1,0 +1,8 @@
+{
+  "name": "recall-gre",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A recall-first GRE vocabulary practice app with original sample material",
+  "scripts": { "test": "node tests/quiz.js && node tests/workflows.js" },
+  "engines": { "node": ">=20" }
+}
